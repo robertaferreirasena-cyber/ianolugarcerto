@@ -14,9 +14,9 @@
 
   // Função pública do banco da Jornada do Lead (Supabase RPC intake_submit): cria/atualiza o lead
   // e grava o briefing na fila da fábrica. A chave abaixo é a PUBLICÁVEL (feita para sites públicos).
-  var JORNADA_ENDPOINT = 'https://etefdgvcriktzubeqylp.supabase.co/rest/v1/rpc/intake_submit';
-  var JORNADA_KEY = 'sb_publishable_m5ePlRmEVqq7ayaRIhPxYw_zw2_tHD3';
-  var WHATSAPP = '5551997980507';
+  var JORNADA_ENDPOINT = 'https://jornadadolead.ianolugarcerto.tech/rest/v1/rpc/intake_submit';
+  var JORNADA_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Impvcm5hZGEiLCJhdWQiOiJhdXRoZW50aWNhdGVkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg2MDA1NjgsImV4cCI6MjExMzk2MDU2OH0.d2Kh95p-CqrgVdjs2p4uPejOE_LbTd6Knf-4d-ZTZUs';
+  var WHATSAPP = '5548998396043';
   var QUIZ_ID = 'ianolugarcerto';
 
   /* ---------- Etapas ---------- */
